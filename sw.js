@@ -1,6 +1,6 @@
 // Generated from production assets. Personal ledger data stays in IndexedDB.
-const CACHE = 'expense-ledger-assets-49b0edafde4ea09e';
-const ASSETS = ["./apple-touch-icon.png","./assets/index-76sNUsgP.js","./assets/index-DItGeoVw.css","./assets/web-BC_e2sFk.js","./assets/web-CJxQYxLc.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest","./samples/2026-11/categories.json","./samples/2026-11/expected.json","./samples/2026-11/journal_settings.json","./samples/2026-11/records/2026-11.json","./samples/2026-11/settings.json"];
+const CACHE = 'expense-ledger-assets-23d84e1caf416b51';
+const ASSETS = ["./apple-touch-icon.png","./assets/index-BI1u8sE9.js","./assets/index-D7i4QcIT.css","./assets/web-CIjZOpI3.js","./assets/web-DFtgSqR3.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest","./samples/2026-11/categories.json","./samples/2026-11/expected.json","./samples/2026-11/journal_settings.json","./samples/2026-11/records/2026-11.json","./samples/2026-11/settings.json"];
 const URLS = new Set(ASSETS.map(path => new URL(path, self.registration.scope).href));
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
